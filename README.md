@@ -1,4 +1,4 @@
-# LOngitudinal TUmor Spheroid Optimized Cell Tracker (LOTUS OCT)
+# LOngitudinal TUmor Spheroid Optimized Cell Tracker with Optical Coherence Tomography (LOTUS OCT<sup>2</sup>)
 A deep learning based algorithm for semantic segmentation and subsequent analysis of tumor spheroids in Optical Coherence Tomography (OCT) images.
 
 ## Table of contents
@@ -13,79 +13,79 @@ A deep learning based algorithm for semantic segmentation and subsequent analysi
 ## General info
 This method is intended to segment OCT images of tumor spheroids and calculate their volume, sphericity, cell count, cell density, and regional cell densities. 
 
+What application does
+Why certain technologies were used
+Challenges in developing, future directions
+
+## Installation 
+
 
 ## Dataset
 The dataset is 105 image slices from a representative 3D OCT image of a tumor spheroid
 
-	
+
+## Usage examples
+
+
 ## Technologies
 Project is created with:
 
-* Python version: 3.13.9
-* Tensorflow version: 2.21.0
-* Numpy version: 2.3.5
-* Matplotlib version: 3.10.6
-* OpenCV version: 4.13.0
-* Keras version: 3.13.2
-* Skimage version: 0.25.2
-* Scipy version: 1.16.3
+* <img src="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg" width=16 height=16> Python version: 3.13.9
+* <img src="https://avatars.githubusercontent.com/u/15658638?s=280&v=4" width=16 height=16> Tensorflow version: 2.21.0
+* <img src="https://avatars.githubusercontent.com/u/34455048?s=200&v=4" width=16 height=16> Keras version: 3.13.2
+* <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" width=16 height=16> Scikit-learn version: 1.7.2
+* <img src="https://avatars.githubusercontent.com/u/288276?s=48&v=4" width=16 height=16> Numpy version: 2.3.5
+* <img src="https://avatars.githubusercontent.com/u/215947?s=48&v=4" width=16 height=16> Matplotlib version: 3.10.6
+* <img src="https://avatars.githubusercontent.com/u/5009934?s=48&v=4" width=16 height=16> OpenCV version: 4.13.0
+* <img src="https://avatars.githubusercontent.com/u/897180?s=48&v=4" width=16 height=16> Skimage version: 0.25.2
+* <img src="https://avatars.githubusercontent.com/u/288277?s=48&v=4" width=16 height=16> Scipy version: 1.16.3
+* JSON version: 2.0.9
 * Tifffile version: 2025.10.4
-* Matplotlib
-* OS
-* Glob
-* CSV
+* CSV version: 1.0
 
 ## Architecture
  
-#### `unet_model.py`
+> ### `unet_model.py`
 
 
 ## Model Training
 
-#### `json_mask_reading.ipynb`
+> ### `json_mask_reading.ipynb`
 
 
 
-#### `LOTUS_OCT_Training.ipynb`
+> ### `LOTUS_OCT_Training.ipynb`
 
 
 ## Model Usage
 
 
-#### `LOTUS_OCT.ipynb`
+> ### `LOTUS_OCT.ipynb`
 
-Input variables:
-* `INPUT_FOLDER_PATHS`
-* `REGIONAL_DENSITY_ANALYSIS`
-* `ROI_PLUG_RADIUS`
-* `ROI_PLUG_SPACING`
-* `SPHEROID_PLOTTING`
+Variables to change: <br>
+`INPUT_FOLDER_PATHS` - list of folder paths to analyze <br>
+`REGIONAL_DENSITY_ANALYSIS` - bool to enable regional cell density analysis <br>
+`ROI_PLUG_RADIUS` - radius of regional plugs <br>
+`ROI_PLUG_SPACING` - spacing between regional plugs <br>
+`SPHEROID_PLOTTING` - bool to enable spheroid cell plotting
 
-Analysis variables:
-* `DOWNSAMPLE_FACTOR_Z`
-* `EXPOSURE_CUTOFF`
-* `EXPOSURE_GAIN`
-* `AREA_THRESHOLD`
-* `CELL_COUNT_MIN_SPACING`
 
-Model variables:
-* `MODEL_WEIGHTS_FILE_PATH`
-* `N_CLASSES`
-* `MODEL_SIZE`
-* `SCALE_FACTOR_X`
-* `SCALE_FACTOR_Y`
-* `SCALE_FACTOR_Z`
+> ### `analysis_functions.ipynb`
 
-#### `analysis_functions.ipynb`
+`read_image` <br>
+`image_tracing` <br>
+`segmentation` <br>
+`cell_counter` <br>
+`reference_count_density` <br>
+`roi_reference_points` <br>
+`plot_spheroid_spots` <br>
+`save_spheroid_data` <br>
+`save_roi_data` 
 
-* `read_image`
-* `image_tracing`
-* `segmentation`
-* `cell_counter`
-* `reference_count_density`
-* `roi_reference_points`
-* `plot_spheroid_spots`
-* `save_spheroid_data`
-* `save_roi_data`
+
+## License
+
+
+## Credits/Acknowledgements
 
 ## References
