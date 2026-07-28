@@ -1,5 +1,5 @@
 # LOngitudinal TUmor Spheroid Optimized Cell Tracker with Optical Coherence Tomography (LOTUS OCT<sup>2</sup>)
-A deep learning based algorithm for semantic segmentation and subsequent analysis of tumor spheroids in Optical Coherence Tomography (OCT) images.
+A software application for semantic segmentation and subsequent morphological analysis of tissue engineered tumor spheroids imaged with Optical Coherence Tomography.  
 
 ## Table of contents
 * [General info](#general-info)
@@ -11,7 +11,7 @@ A deep learning based algorithm for semantic segmentation and subsequent analysi
 * [References](#references)
 
 ## General info
-This method is intended to segment OCT images of tumor spheroids and calculate their volume, sphericity, cell count, cell density, and regional cell densities. 
+This method enables high-speed, batch processed image analysis that eliminates user variability and outputs accurate measurements of tumor spheroid volume, sphericity, global cell count and cell density, and regional cell densities.
 
 What application does
 Why certain technologies were used
@@ -21,7 +21,7 @@ Challenges in developing, future directions
 
 
 ## Dataset
-The dataset is 105 image slices from a representative 3D OCT image of a tumor spheroid
+The dataset is 222 image slices from a representative OCT image of a 3D tumor spheroid construct.
 
 
 ## Usage examples
