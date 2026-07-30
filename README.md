@@ -21,10 +21,11 @@ Challenges in developing, future directions
 
 
 ## Dataset
-The dataset is 222 image slices from a representative OCT image of a 3D tumor spheroid construct.
+The dataset is 200 image slices from a representative OCT image of a 3D tumor spheroid construct.
 
 
 ## Usage examples
+<img src="/imgs/364well_D10_D4_spheroid_spots.png" width=400 height=400>
 
 
 ## Technologies
@@ -83,9 +84,6 @@ Variables to change: <br>
 `save_roi_data` 
 
 
-## License
-
-
-## Credits/Acknowledgements
-
 ## References
+​Roberge, C. L., Kingsley, D. M., Faulkner, D. E., Sloat, C. J., Wang, L., Barroso, M., Intes, X., & Corr, D. T. (2020). Non-Destructive Tumor Aggregate Morphology and Viability Quantification at Cellular Resolution, During Development and in Response to Drug. Acta Biomaterialia, 117, 322–334. https://doi.org/10.1016/j.actbio.2020.09.042 <br>
+Roberge, C. L., Wang, L., Barroso, M., & Corr, D. T. (2022). Non-Destructive Evaluation of Regional Cell Density Within Tumor Aggregates Following Drug Treatment. Journal of Visualized Experiments, 2022(184). https://doi.org/10.3791/64030 
