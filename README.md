@@ -1,34 +1,37 @@
 # LOngitudinal TUmor Spheroid Optimized Cell Tracker with Optical Coherence Tomography (LOTUS OCT<sup>2</sup>)
-A software application for semantic segmentation and subsequent morphological analysis of tissue engineered tumor spheroids imaged with Optical Coherence Tomography.  
+A software application for semantic segmentation and subsequent morphological analysis of tissue engineered tumor spheroids imaged with Optical Coherence Tomography (OCT). This method enables high-speed, batch processed image analysis that eliminates user variability. 
 
 ## Table of contents
 * [General info](#general-info)
-* [Model Usage](#model-usage)
 * [Architecture](#architecture)
 * [Dataset](#dataset)
 * [Model Training](#model-training)
 * [Technologies](#technologies)
+* [Usage](#usage)
 * [References](#references)
 
 ## General info
-This method enables high-speed, batch processed image analysis that eliminates user variability and outputs accurate measurements of tumor spheroid volume, sphericity, global cell count and cell density, and regional cell densities.
-
-<img src="/imgs/Analysis_Workflow.png" width=850 height=500>
+It outputs accurate measurements of tumor spheroid volume, sphericity, global cell count and cell density, and regional cell densities.
 
 
-## Model Usage
-<img src="/imgs/364well_D10_D4_spheroid_spots.png" width=400 height=400>
+<img src="/imgs/Analysis_Workflow.png">
 
-## Architecture
- 
-<img src="/imgs/U-Net.png" width=500 height=200>
+
+<img src="/imgs/364well_D10_D4_spheroid_plot.png" width=400 height=400>
 
 ## Dataset
 The dataset is 200 image slices from a representative OCT image of a 3D tumor spheroid construct.
 
-## Model Training
+Images were manually segmented using the [makesense.ai](https://www.makesense.ai/) tool. 
 
+## Architecture
+[U-Net](https://www.geeksforgeeks.org/machine-learning/u-net-architecture-explained/) is a type of convolutional neural network primarily used for image segmentation. It is commonly used for biomedical images because it performs well with small amounts of labeled data and is able to detect subtle boundaries.
 
+The following figure depicts a detailed schematic of the UNet architecture used for this project. 
+<img src="/imgs/U-Net.png">
+The algorithm takes a grayscale OCT image slice as the input and outputs the slice segmented into tumor and background components. 
+
+The U-Net model was trained using an 80/20 train/test data split with random splitting. 
 <img src="/imgs/training_validation_results.png">
 
 
@@ -49,27 +52,42 @@ Project is created with:
 * CSV version: 1.0
 
 
+## Usage
+
+> ### `json_annotation_conversion.ipynb`
+
+Variables to change: 
+* `JSON_FILE_PATH` - file path for VGG JSON annotations
+* `ORIGINAL_IMAGES_PATH` - file path for original OCT images
+* `IMAGE_MASKS_PATH` - file path to save segmentation masks
+* `class_dict` - segmentation labels in JSON annotations 
+
+> ### `unet_model.py`
+
+No variables to change
+
+> ### `LOTUS_OCT_Training.ipynb`
+
+Variables to change: 
+* `SIZE_X` - width of image
+* `SIZE_Y` - height of image
+* `N_CLASSES` - number of classes for segmentation
+* `ORIGINAL_IMAGES_PATH` - file path for original OCT images
+* `IMAGE_MASKS_PATH` - file path for segmentation masks
+* `MODEL_WEIGHTS_FILE_PATH` - file path to save model weights
+
 > ### `LOTUS_OCT.ipynb`
 
-Variables to change: <br>
-`INPUT_FOLDER_PATHS` - list of folder paths to analyze <br>
-`REGIONAL_DENSITY_ANALYSIS` - bool to enable regional cell density analysis <br>
-`ROI_PLUG_RADIUS` - radius of regional plugs <br>
-`ROI_PLUG_SPACING` - spacing between regional plugs <br>
-`SPHEROID_PLOTTING` - bool to enable spheroid cell plotting
-
+Variables to change: 
+* `INPUT_FOLDER_PATHS` - list of folder paths to analyze 
+* `REGIONAL_DENSITY_ANALYSIS` - bool to enable regional cell density analysis 
+* `ROI_PLUG_RADIUS` - radius of regional plugs 
+* `ROI_PLUG_SPACING` - spacing between regional plugs 
+* `SPHEROID_PLOTTING` - bool to enable spheroid cell plotting
 
 > ### `analysis_functions.ipynb`
 
-`read_image` <br>
-`image_tracing` <br>
-`segmentation` <br>
-`cell_counter` <br>
-`reference_count_density` <br>
-`roi_reference_points` <br>
-`plot_spheroid_spots` <br>
-`save_spheroid_data` <br>
-`save_roi_data` 
+No variables to change
 
 
 ## References
