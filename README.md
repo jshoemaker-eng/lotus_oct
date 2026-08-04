@@ -42,6 +42,7 @@ Project is created with:
 ## Architecture
  
 > ### `unet_model.py`
+<img src="/imgs/U-Net.png" width=500 height=200>
 
 
 ## Model Training
