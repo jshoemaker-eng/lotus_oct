@@ -3,24 +3,33 @@ A software application for semantic segmentation and subsequent morphological an
 
 ## Table of contents
 * [General info](#general-info)
-* [Dataset](#dataset)
-* [Usage Examples](#usage-examples)
-* [Technologies](#technologies)
-* [Architecture](#architecture)
-* [Model Training](#model-training)
 * [Model Usage](#model-usage)
+* [Architecture](#architecture)
+* [Dataset](#dataset)
+* [Model Training](#model-training)
+* [Technologies](#technologies)
 * [References](#references)
 
 ## General info
 This method enables high-speed, batch processed image analysis that eliminates user variability and outputs accurate measurements of tumor spheroid volume, sphericity, global cell count and cell density, and regional cell densities.
 
+<img src="/imgs/Analysis_Workflow.png" width=850 height=500>
+
+
+## Model Usage
+<img src="/imgs/364well_D10_D4_spheroid_spots.png" width=400 height=400>
+
+## Architecture
+ 
+<img src="/imgs/U-Net.png" width=500 height=200>
 
 ## Dataset
 The dataset is 200 image slices from a representative OCT image of a 3D tumor spheroid construct.
 
+## Model Training
 
-## Usage examples
-<img src="/imgs/364well_D10_D4_spheroid_spots.png" width=400 height=400>
+
+<img src="/imgs/training_validation_results.png">
 
 
 ## Technologies
@@ -38,24 +47,6 @@ Project is created with:
 * JSON version: 2.0.9
 * Tifffile version: 2025.10.4
 * CSV version: 1.0
-
-## Architecture
- 
-> ### `unet_model.py`
-<img src="/imgs/U-Net.png" width=500 height=200>
-
-
-## Model Training
-
-> ### `json_mask_reading.ipynb`
-
-
-
-> ### `LOTUS_OCT_Training.ipynb`
-
-<img src="/imgs/training_validation_results.png">
-
-## Model Usage
 
 
 > ### `LOTUS_OCT.ipynb`
