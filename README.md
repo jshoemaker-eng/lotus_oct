@@ -4,6 +4,7 @@ A software application for semantic segmentation and subsequent morphological an
 ## Table of contents
 * [General info](#general-info)
 * [Dataset](#dataset)
+* [Usage Examples](#usage-examples)
 * [Technologies](#technologies)
 * [Architecture](#architecture)
 * [Model Training](#model-training)
@@ -12,12 +13,6 @@ A software application for semantic segmentation and subsequent morphological an
 
 ## General info
 This method enables high-speed, batch processed image analysis that eliminates user variability and outputs accurate measurements of tumor spheroid volume, sphericity, global cell count and cell density, and regional cell densities.
-
-What application does
-Why certain technologies were used
-Challenges in developing, future directions
-
-## Installation 
 
 
 ## Dataset
@@ -57,6 +52,7 @@ Project is created with:
 
 > ### `LOTUS_OCT_Training.ipynb`
 
+<img src="/imgs/training_validation_results.png">
 
 ## Model Usage
 
