@@ -11,7 +11,10 @@ A software application for semantic segmentation and subsequent morphological an
 * [References](#references)
 
 ## General info
-It outputs accurate measurements of tumor spheroid volume, sphericity, global cell count and cell density, and regional cell densities.
+The figure below shows the overall workflow of the application. 
+
+It exports accurate measurements of tumor spheroid volume, sphericity, global cell count and cell density, and regional cell densities to CSV files and generates 3D plots of the spheroid cells.
+
 
 
 <img src="/imgs/Analysis_Workflow.png">
@@ -88,8 +91,3 @@ Variables to change:
 > ### `analysis_functions.ipynb`
 
 No variables to change
-
-
-## References
-​Roberge, C. L., Kingsley, D. M., Faulkner, D. E., Sloat, C. J., Wang, L., Barroso, M., Intes, X., & Corr, D. T. (2020). Non-Destructive Tumor Aggregate Morphology and Viability Quantification at Cellular Resolution, During Development and in Response to Drug. Acta Biomaterialia, 117, 322–334. https://doi.org/10.1016/j.actbio.2020.09.042 <br>
-Roberge, C. L., Wang, L., Barroso, M., & Corr, D. T. (2022). Non-Destructive Evaluation of Regional Cell Density Within Tumor Aggregates Following Drug Treatment. Journal of Visualized Experiments, 2022(184). https://doi.org/10.3791/64030 
