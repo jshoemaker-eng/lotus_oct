@@ -8,7 +8,6 @@ A software application for semantic segmentation and subsequent morphological an
 * [Model Training](#model-training)
 * [Technologies](#technologies)
 * [Usage](#usage)
-* [References](#references)
 
 ## General info
 The figure below shows the overall workflow of the application. 
